@@ -1,24 +1,23 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --spacing-232: 232px;
   --color-primary: #2c7ef8;
 }
 
 @layer base {
+  h1 {
+    @apply font-bold text-3xl text-gray-900 dark:text-gray-200;
+  }
+
   p {
-    @apply text-red-600 font-light;
+    @apply font-light text-gray-600 dark:text-gray-400;
   }
 }
 
 @layer components {
-  .main-text {
-    @apply text-primary text-4xl underline font-bold;
-  }
-
-  .my-content-center {
-    @apply flex items-center justify-center;
-  }
 }
 
 @utility flex-center {
